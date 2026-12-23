@@ -1,0 +1,16 @@
+[
+  {
+    "layout": "split",
+    "sourceAnchor": "scene-12",
+    "previewAnchor": "scene-12"
+  },
+  {
+    "layout": "preview",
+    "previewAnchor": "scene-3"
+  },
+  {
+    "layout": "split",
+    "sourceAnchor": "scene-12",
+    "previewAnchor": "scene-1"
+  }
+]
